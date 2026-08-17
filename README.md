@@ -10,7 +10,6 @@
 - Menambahkan visualisasi dan analisis perbandingan kinerja CBF dan UBCF.<br>
 
 <br>
-<br>
 
 - Hasil evaluasi menunjukkan CBF memperoleh Precision 0,0277, Recall 0,0840, dan F1-Score 0,0377.<br>
 - UBCF memperoleh Precision 0,0033, Recall 0,0073, dan F1-Score 0,0042.<br>
